@@ -1,4 +1,6 @@
-# Akyn Now Playing Dock
+# TuneDock
+
+旧称 / Former name / Nome anterior: **Akyn Now Playing Dock**
 
 YouTubeで再生中の曲情報を取得し、OBS Studio上へ表示するためのWindows向けツールです。
 
@@ -20,32 +22,26 @@ Uma ferramenta para Windows que exibe no OBS Studio as informações da música 
 
 ## 概要
 
-Akyn Now Playing Dockは、YouTubeで再生中の曲名などを取得し、OBS Studioのカスタムブラウザドックや配信画面へ表示するためのツールです。
+TuneDockは、YouTubeで再生中の曲名などを取得し、OBS Studioのカスタムブラウザドックや配信画面へ表示するためのツールです。
 
 主な機能：
 
 - YouTubeで再生中の曲情報を取得
 - OBS Studioのカスタムブラウザドックとして使用
-- 曲名表示用HTMLを生成
+- ブラウザーソースに曲名とサムネイルを表示
 - 表示デザインの設定
-- 導入・更新・修復・削除を管理画面から実行
+- Setupで導入・修復、Uninstallで削除
 - 診断TXTと報告用ログTXTの作成
 
-## ダウンロード
+## ダウンロードと導入
 
-最新版は以下のページからダウンロードしてください。
+現在の配布候補は **TuneDock 2.0.0-candidate1-rev11** です。[Windows x64用ZIP](https://raw.githubusercontent.com/akyn171/AkynNowPlayingDock/ef5d9b512500d6d2afa0210a2e2df2ba8bdd03f1/candidate1-rev11.zip) ／ [変更点・SHA-256](https://github.com/akyn171/AkynNowPlayingDock/releases/tag/v2.0.0-candidate1-rev11)
 
-[最新バージョンをダウンロード](https://github.com/akyn171/AkynNowPlayingDock/releases/latest)
+OBSを終了し、ZIP全体を展開して `candidate1-rev11/Setup.exe` を開きます。`Payload` と `payload-manifest.sha256` はSetupと同じ場所に置いてください。Microsoft Edgeが必要です。OBSの自動登録はOBS 31以降の標準保存先に対応します。
 
-## 導入方法
+rev11は未署名で、Windows Smart App Controlが配布本体を拒否した記録があります。該当する環境では署名対応版をお待ちください。実OBSでの配信・録画表示は未確認です。rev12は開発中です。
 
-1. 最新版のZIPファイルをダウンロードします。
-2. ZIPファイルを右クリックして、すべて展開します。
-3. 展開したフォルダ内の`setup.bat`を実行します。
-4. 管理画面で`導入・更新`を実行します。
-5. 導入完了後、Dockを起動します。
-
-> ZIPファイルの中から直接`setup.bat`を実行しないでください。必ずすべて展開してから実行してください。
+旧名の1.xを利用中の方は、[v1.2.9のZIPと導入手順](https://github.com/akyn171/AkynNowPlayingDock/releases/tag/v1.2.9)を参照してください。
 
 ## 不具合報告・改善提案
 
@@ -72,34 +68,26 @@ Akyn Now Playing Dockは、YouTubeで再生中の曲名などを取得し、OBS 
 
 ## Overview
 
-Akyn Now Playing Dock retrieves information about the currently playing YouTube track and displays it in OBS Studio.
+TuneDock retrieves information about the currently playing YouTube track and displays it in OBS Studio.
 
 Main features:
 
 - Retrieves information about the currently playing YouTube track
 - Works as an OBS Studio custom browser dock
-- Generates HTML for displaying track information
+- Displays track information and artwork in an OBS browser source
 - Customizable display design
-- Installation, update, repair, and removal through the management window
+- Installation and repair with Setup, removal with Uninstall
 - Creates diagnostic TXT and support log TXT files
 
-## Download
+## Download and installation
 
-Download the latest version from the following page:
+**TuneDock 2.0.0-candidate1-rev11** is available for Windows x64. [Download the ZIP](https://raw.githubusercontent.com/akyn171/AkynNowPlayingDock/ef5d9b512500d6d2afa0210a2e2df2ba8bdd03f1/candidate1-rev11.zip) · [Release notes and SHA-256](https://github.com/akyn171/AkynNowPlayingDock/releases/tag/v2.0.0-candidate1-rev11)
 
-[Download the latest version](https://github.com/akyn171/AkynNowPlayingDock/releases/latest)
+Close OBS, extract the entire ZIP, and open `candidate1-rev11/Setup.exe`. Keep the Payload folder and payload-manifest.sha256 alongside Setup. Microsoft Edge is required. Automatic registration supports OBS 31 or later with its default configuration location.
 
-## Installation
+This candidate is unsigned. Windows Smart App Control has blocked the supplied executable on a test PC. If Windows blocks it, wait for a signed version. Live streaming and recording with this build have not been verified in OBS. Rev12 is in development.
 
-1. Download the latest ZIP file.
-2. Extract all files from the ZIP archive.
-3. Run`setup.bat`from the extracted folder.
-4. Select`導入・更新`in the management window.
-5. Start the Dock after the installation is complete.
-
-> Do not run`setup.bat`directly from inside the ZIP archive. Extract all files before running it.
-
-The application interface is currently primarily available in Japanese.
+For the 1.x version under the former name, see the [v1.2.9 download and installation instructions](https://github.com/akyn171/AkynNowPlayingDock/releases/tag/v1.2.9).
 
 ## Bug reports and feature requests
 
@@ -126,34 +114,26 @@ Before publishing screenshots or log files, make sure they do not contain person
 
 ## Visão geral
 
-O Akyn Now Playing Dock obtém informações da música reproduzida no YouTube e as exibe no OBS Studio.
+O TuneDock obtém informações da música reproduzida no YouTube e as exibe no OBS Studio.
 
 Principais funções:
 
 - Obtém informações da música reproduzida no YouTube
 - Funciona como um Dock de navegador personalizado do OBS Studio
-- Gera HTML para exibir as informações da música
+- Exibe o título e a capa da música em uma fonte de navegador do OBS
 - Permite personalizar o design da exibição
-- Instalação, atualização, reparo e remoção pela janela de gerenciamento
+- Instalação e reparo pelo Setup e remoção pelo Uninstall
 - Criação de TXT de diagnóstico e TXT de logs para suporte
 
-## Download
+## Download e instalação
 
-Baixe a versão mais recente na página abaixo:
+O **TuneDock 2.0.0-candidate1-rev11** está disponível para Windows x64. [Baixar o ZIP](https://raw.githubusercontent.com/akyn171/AkynNowPlayingDock/ef5d9b512500d6d2afa0210a2e2df2ba8bdd03f1/candidate1-rev11.zip) · [Notas da versão e SHA-256](https://github.com/akyn171/AkynNowPlayingDock/releases/tag/v2.0.0-candidate1-rev11)
 
-[Baixar a versão mais recente](https://github.com/akyn171/AkynNowPlayingDock/releases/latest)
+Feche o OBS, extraia todo o ZIP e abra `candidate1-rev11/Setup.exe`. Mantenha a pasta Payload e o arquivo payload-manifest.sha256 ao lado do instalador. É necessário ter o Microsoft Edge. O registro automático funciona no OBS 31 ou posterior com a configuração no local padrão.
 
-## Instalação
+Esta versão de teste não tem assinatura digital. O Smart App Control do Windows bloqueou o executável em um PC de teste. Se o Windows bloquear a execução, aguarde uma versão assinada. A transmissão e a gravação no OBS ainda não foram verificadas. A revisão 12 está em desenvolvimento.
 
-1. Baixe o arquivo ZIP da versão mais recente.
-2. Extraia todos os arquivos do ZIP.
-3. Execute o arquivo`setup.bat`na pasta extraída.
-4. Selecione`導入・更新`na janela de gerenciamento.
-5. Inicie o Dock após a conclusão da instalação.
-
-> Não execute o`setup.bat`diretamente de dentro do arquivo ZIP. Extraia todos os arquivos antes de executá-lo.
-
-Atualmente, a interface do aplicativo está disponível principalmente em japonês.
+Para a série 1.x com o nome anterior, consulte o [download e o guia da versão v1.2.9](https://github.com/akyn171/AkynNowPlayingDock/releases/tag/v1.2.9).
 
 ## Relatórios de erros e sugestões
 
@@ -180,4 +160,4 @@ Antes de publicar capturas de tela ou arquivos de log, confirme que eles não co
 
 Developed and maintained by [akyn171](https://github.com/akyn171).
 
-Support repository: [AkynNowPlayingDock-Support](https://github.com/akyn171/AkynNowPlayingDock-Support)
+Support repository: [TuneDock Support](https://github.com/akyn171/AkynNowPlayingDock-Support)
